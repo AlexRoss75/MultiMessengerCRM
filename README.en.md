@@ -34,7 +34,7 @@ Give the agent access to your PC and send this request.
 
 ## Update CRM
 
-In the Windows app, select **Menu → Updates → Update program**. Wait for CRM to restart. Your settings, accounts and conversations stay in place.
+In the Windows app, select **Menu → Updates → Update program**. The button is disabled while the update runs. Wait for CRM to restart. Your settings, accounts and conversations stay in place.
 
 In **0.1.4 and 0.1.5**, select **Maintenance → Update program** once. These versions have no progress indicator. Wait for the new version number to appear.
 
@@ -44,8 +44,14 @@ Open **Accounts** and find the right number and messenger. Click **Settings** at
 
 The red **Delete account from CRM** button appears there once both links are gone. Check the number, messenger and chat count before confirming. Deletion permanently removes the chats and attachments from CRM and the connected staff site. The account and messages remain in the messenger. [Step-by-step guide in Russian](GUIDE.md#как-удалить-аккаунт-из-crm)
 
+## Phone commands and system controls
+
+Select the phones in the table and open **Menu**. In **Phone commands**, choose an action. Restarting the ADB server affects all phones.
+
+To pause CRM, select **Menu → Stop system**. To resume, select **Start system** in the main window.
+
 ## Staff site and data transfer
 
-- To set up a staff site, open **Menu → Staff site**. Enter the HTTPS site URL, FTP and MySQL settings from your host and select **Install staff site**. Use an empty database and a hosting account with PHP and FTPS. After updating CRM, select **Update staff site**.
+- To set up a staff site, open **Menu → Staff site**. Enter the HTTPS site URL and FTP details. Select **Test FTP** to verify sign-in and read access to the directory. Enter the MySQL settings, select **Install staff site** and wait for confirmation. The counter shows how many files CRM has uploaded and verified. Use an empty database and a hosting account with PHP and FTPS. After updating CRM, select **Update staff site**.
 - To move to another PC, open **Menu → Transfer data**. Select the sections, export to an empty folder and take `MMCRM.transfer` to the new PC. The file can contain sign-in details and messages. Keep it private. Import conversations into an empty CRM before connecting a staff site.
 - To check your version or open logs, select **Menu → Diagnostics**.
