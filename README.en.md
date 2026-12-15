@@ -34,9 +34,9 @@ Give the agent access to your PC and send this request.
 
 ## Update CRM
 
-In the Windows app, select **Menu → Updates → Update program**. The button is disabled while the update runs. Wait for CRM to restart. Your settings, accounts and conversations stay in place.
+Open **Menu → Updates**. CRM checks GitHub automatically. If an update is available, select **Install … and restart CRM**. You can follow the download on this page. Wait for CRM to restart. Your settings, accounts and conversations stay in place.
 
-In **0.1.4 and 0.1.5**, select **Maintenance → Update program** once. These versions have no progress indicator. Wait for the new version number to appear.
+In 0.1.06 and 0.1.07, select **Menu → Updates → Update program**. In 0.1.4 and 0.1.5, select **Maintenance → Update program** once. Wait for the new version number to appear.
 
 ## Delete an account from CRM
 
@@ -54,4 +54,4 @@ To pause CRM, select **Menu → Stop system**. To resume, select **Start system*
 
 - To set up a staff site, open **Menu → Staff site**. Enter the HTTPS site URL and FTP details. Select **Test FTP** to verify sign-in and read access to the directory. Enter the MySQL settings, select **Install staff site** and wait for confirmation. The counter shows how many files CRM has uploaded and verified. Use an empty database and a hosting account with PHP and FTPS. After updating CRM, select **Update staff site**.
 - To move to another PC, open **Menu → Transfer data**. Select the sections, export to an empty folder and take `MMCRM.transfer` to the new PC. The file can contain sign-in details and messages. Keep it private. Import conversations into an empty CRM before connecting a staff site.
-- To check your version or open logs, select **Menu → Diagnostics**.
+- **Menu → Diagnostics** checks the local site and chat list as soon as the page opens. Select **Open logs** for details.
