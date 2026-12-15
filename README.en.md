@@ -1,33 +1,51 @@
 # Multi Messenger CRM
 
-[Русский](README.md) · **Windows x64** · English and Russian interface
+[Русский](README.md) · Windows x64 · English and Russian interface
 
-Manage WhatsApp, Telegram and MAX conversations in one inbox. Connect Android phones, keep track of contacts, use reply templates and review the message queue. The director can also set up a separate website for staff.
+Manage WhatsApp, Telegram and MAX conversations, contacts and reply templates in one inbox. The director runs CRM on a Windows PC. Staff can use a separate website.
 
 **[Download the Windows installer](https://github.com/AlexRoss75/MultiMessengerCRM/releases/latest/download/MultiMessengerCRM-Setup.exe)** · [Release notes](https://github.com/AlexRoss75/MultiMessengerCRM/releases/latest)
 
 ## Install it yourself
 
-1. Save **MultiMessengerCRM-Setup.exe** to Downloads and run it. You can download the installer without a GitHub account or Git.
-2. Keep `C:\MMCRM` or choose an empty folder. If Windows asks to install Microsoft runtime components, approve the prompt.
-3. Open **Multi Messenger CRM** from the desktop. Wait for MySQL and PHP to start and choose **Open chats**. A fresh installation has an empty inbox.
-4. To connect an Android phone, enable USB debugging and connect the phone by cable. Confirm the prompt on the phone and check the number under **Accounts**.
+1. Download and run **MultiMessengerCRM-Setup.exe**. The installer includes PHP, MySQL and Node.js.
+2. Keep `C:\MMCRM` or select another empty folder.
+3. Wait for **System is running** in the Windows app, then click **Open chats**. Your inbox opens in the browser.
+4. To use a web account, install **Google Chrome**, open **Accounts**, click **+**, choose the messenger, enter the number with the country code and sign in. To connect an Android phone, enable USB debugging, attach the phone by USB and approve the connection on the phone.
 
-The installer is currently unsigned. To check the download, open PowerShell in the download folder, run `Get-FileHash .\MultiMessengerCRM-Setup.exe` and compare the result with SHA256 on the [release page](https://github.com/AlexRoss75/MultiMessengerCRM/releases/latest).
+Use the **Multi Messenger CRM** desktop shortcut to start the app next time. You can delete the downloaded installer.
 
-You can remove the downloaded installer after setup. Keep the installation folder. The `app` folder holds the program, `data` holds your settings and conversations, and `logs` contains diagnostic information.
+~~~text
+C:\MMCRM\
+├── app\             Program files and dependencies
+├── data\            Settings, conversations and attachments
+├── logs\            Diagnostic logs
+├── .mmcrm-install   Installation marker
+└── .mmcrm-lock      Lock for maintenance operations
+~~~
+
+The installer is unsigned. To verify it, run `Get-FileHash .\MultiMessengerCRM-Setup.exe` in PowerShell from the download folder. Compare the result with SHA-256 on the [release page](https://github.com/AlexRoss75/MultiMessengerCRM/releases/latest).
 
 ## Install with an AI agent
 
-Give the agent permission to run programs on this PC, then copy this request.
+Give the agent access to your PC and send this request.
 
-> Install Multi Messenger CRM from https://github.com/AlexRoss75/MultiMessengerCRM using https://github.com/AlexRoss75/MultiMessengerCRM/blob/main/GUIDE.md#agent. Check for an existing installation first. If found, report its health and version without reinstalling it. Otherwise download the official EXE from the latest release, verify its SHA256, install it, start it and verify the inbox. Report the version, location and results in English. Do not connect accounts, send messages or import data without my permission.
+> Install Multi Messenger CRM from https://github.com/AlexRoss75/MultiMessengerCRM using https://github.com/AlexRoss75/MultiMessengerCRM/blob/main/GUIDE.md#agent. If already installed, check its health and report the version. Otherwise download the latest official EXE, verify its SHA-256, install it and check the inbox. Report the version, location and results in English. Do not connect accounts, send messages or import data without my permission.
 
-## Updates and data
+## Update CRM
 
-- Use **Maintenance → Check for updates**, then **Update program**. You can also run the new installer in the existing folder. Updates preserve your settings and data.
-- If setup reports incompatible data, keep the existing installation. Use **Maintenance → Transfer data** with a separate clean installation. Save your transfer password separately. A browser profile may require signing in again on a different PC.
-- For the optional staff website you need HTTPS hosting, PHP, MySQL and FTPS. In **Maintenance**, choose **Configure site connection**, then **Install staff site**. For an existing site choose **Update staff site**.
-- For troubleshooting use **Diagnostics** and **Open logs**. Keep credentials, phone numbers, chat content and full logs private.
+In the Windows app, select **Menu → Updates → Update program**. Wait for CRM to restart. Your settings, accounts and conversations stay in place.
 
-[Detailed guide for the director and AI agent (Russian)](GUIDE.md)
+In **0.1.4 and 0.1.5**, select **Maintenance → Update program** once. These versions have no progress indicator. Wait for the new version number to appear.
+
+## Delete an account from CRM
+
+Open **Accounts** and find the right number and messenger. Click **Settings** at the right end of the row or double-click a blank part of the row. Under **Connection**, select **Disconnect web version** and **Disconnect phone** for any active links. Disconnecting keeps your chats.
+
+The red **Delete account from CRM** button appears there once both links are gone. Check the number, messenger and chat count before confirming. Deletion permanently removes the chats and attachments from CRM and the connected staff site. The account and messages remain in the messenger. [Step-by-step guide in Russian](GUIDE.md#как-удалить-аккаунт-из-crm)
+
+## Staff site and data transfer
+
+- To set up a staff site, open **Menu → Staff site**. Enter the HTTPS site URL, FTP and MySQL settings from your host and select **Install staff site**. Use an empty database and a hosting account with PHP and FTPS. After updating CRM, select **Update staff site**.
+- To move to another PC, open **Menu → Transfer data**. Select the sections, export to an empty folder and take `MMCRM.transfer` to the new PC. The file can contain sign-in details and messages. Keep it private. Import conversations into an empty CRM before connecting a staff site.
+- To check your version or open logs, select **Menu → Diagnostics**.
