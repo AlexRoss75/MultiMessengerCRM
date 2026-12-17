@@ -6,6 +6,8 @@ Manage WhatsApp, Telegram and MAX conversations, contacts and reply templates in
 
 **[Download the Windows installer](https://github.com/AlexRoss75/MultiMessengerCRM/releases/latest/download/MultiMessengerCRM-Setup.exe)** · [Release notes](https://github.com/AlexRoss75/MultiMessengerCRM/releases/latest)
 
+**Version 0.1.09 requires an empty folder.** The template table has changed. If you use 0.1.08, keep your existing installation. A fresh installation does not carry your data over automatically.
+
 ## Install it yourself
 
 1. Download and run **MultiMessengerCRM-Setup.exe**. The installer includes PHP, MySQL and Node.js.
@@ -34,9 +36,9 @@ Give the agent access to your PC and send this request.
 
 ## Update CRM
 
-Open **Menu → Updates**. CRM checks GitHub automatically. If an update is available, select **Install … and restart CRM**. You can follow the download on this page. Wait for CRM to restart. Your settings, accounts and conversations stay in place.
+You cannot update 0.1.08 to 0.1.09 in place. Even if CRM offers the update, the installer will stop before replacing your existing application.
 
-In 0.1.06 and 0.1.07, select **Menu → Updates → Update program**. In 0.1.4 and 0.1.5, select **Maintenance → Update program** once. Wait for the new version number to appear.
+For compatible releases, open **Menu → Updates**, select **Install … and restart CRM**, and wait for CRM to restart.
 
 ## Delete an account from CRM
 
