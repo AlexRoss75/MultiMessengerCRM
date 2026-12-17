@@ -6,7 +6,7 @@ Manage WhatsApp, Telegram and MAX conversations, contacts and reply templates in
 
 **[Download the Windows installer](https://github.com/AlexRoss75/MultiMessengerCRM/releases/latest/download/MultiMessengerCRM-Setup.exe)** · [Release notes](https://github.com/AlexRoss75/MultiMessengerCRM/releases/latest)
 
-**Version 0.1.09 requires an empty folder.** The template table has changed. If you use 0.1.08, keep your existing installation. A fresh installation does not carry your data over automatically.
+**Already using 0.1.08 or 0.1.09?** [Update CRM](#update-crm) directly to 0.1.10 and keep your data.
 
 ## Install it yourself
 
@@ -21,6 +21,7 @@ Use the **Multi Messenger CRM** desktop shortcut to start the app next time. You
 C:\MMCRM\
 ├── app\             Program files and dependencies
 ├── data\            Settings, conversations and attachments
+├── backups\         Program and data backups created before updates
 ├── logs\            Diagnostic logs
 ├── .mmcrm-install   Installation marker
 └── .mmcrm-lock      Lock for maintenance operations
@@ -36,9 +37,9 @@ Give the agent access to your PC and send this request.
 
 ## Update CRM
 
-You cannot update 0.1.08 to 0.1.09 in place. Even if CRM offers the update, the installer will stop before replacing your existing application.
+Open **Menu → Updates**, select **Install … and restart CRM**, and wait for CRM to restart.
 
-For compatible releases, open **Menu → Updates**, select **Install … and restart CRM**, and wait for CRM to restart.
+The installer backs up your program and data in `backups`. If validation fails, it restores the previous version. If CRM reports disabled templates, review them in the editor before enabling them again.
 
 ## Delete an account from CRM
 
