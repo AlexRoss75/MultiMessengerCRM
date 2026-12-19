@@ -6,7 +6,7 @@ Manage WhatsApp, Telegram and MAX conversations, contacts and reply templates in
 
 **[Download the Windows installer](https://github.com/AlexRoss75/MultiMessengerCRM/releases/latest/download/MultiMessengerCRM-Setup.exe)** · [Release notes](https://github.com/AlexRoss75/MultiMessengerCRM/releases/latest)
 
-**Already using 0.1.08 or 0.1.09?** [Update CRM](#update-crm) directly to 0.1.10 and keep your data.
+**Already using CRM?** [Update CRM](#update-crm) and keep your data.
 
 ## Install it yourself
 
