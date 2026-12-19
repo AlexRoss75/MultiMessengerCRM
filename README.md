@@ -6,7 +6,7 @@
 
 **[Скачать установщик для Windows](https://github.com/AlexRoss75/MultiMessengerCRM/releases/latest/download/MultiMessengerCRM-Setup.exe)** · [Что нового](https://github.com/AlexRoss75/MultiMessengerCRM/releases/latest) · [Руководство](GUIDE.md)
 
-**Уже есть 0.1.08 или 0.1.09?** [Обновитесь](#обновить-программу) сразу до 0.1.10 с сохранением данных.
+**Уже пользуетесь CRM?** [Обновите программу](#обновить-программу) с сохранением данных.
 
 ## Установить самостоятельно
 
