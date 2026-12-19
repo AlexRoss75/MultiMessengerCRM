@@ -49,9 +49,9 @@ The red **Delete account from CRM** button appears there once both links are gon
 
 ## Phone commands and system controls
 
-Select the phones in the table and open **Menu**. In **Phone commands**, choose an action. Restarting the ADB server affects all phones.
+Open **Menu → Commands**. The system status and either **Stop system** or **Start system** appear at the top. The window stays open when the system stops. You can start or stop CRM without selecting any phones.
 
-To pause CRM, select **Menu → Stop system**. To resume, select **Start system** in the main window.
+To control individual phones, select them in the table, open **Menu → Commands** and choose an action under **Phone commands**. Restarting the ADB server affects all phones. Select **Back to phones** or press **Esc** to return to the table.
 
 ## Staff site and data transfer
 
