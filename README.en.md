@@ -8,9 +8,15 @@ Manage WhatsApp, Telegram and MAX conversations, contacts and reply templates in
 
 **Already using CRM?** [Update CRM](#update-crm) and keep your data.
 
+## Verify the installer
+
+Starting with version 0.1.22, the installer is digitally signed. Download **MultiMessengerCRM-Setup.exe**, right-click the file and open **Properties → Digital Signatures**. Select **ИП Вододохов Николай Сергеевич** and click **Details**. Check that Windows reports a valid signature. If the signature is missing, invalid or belongs to a different publisher, do not run the file.
+
+To check the SHA-256 hash, open PowerShell in the download folder and run `Get-FileHash .\MultiMessengerCRM-Setup.exe -Algorithm SHA256`. Compare the result with the hash on the [release page](https://github.com/AlexRoss75/MultiMessengerCRM/releases/latest).
+
 ## Install it yourself
 
-1. Download and run **MultiMessengerCRM-Setup.exe**. The installer includes PHP, MySQL and Node.js.
+1. Run **MultiMessengerCRM-Setup.exe**. The installer includes PHP, MySQL and Node.js.
 2. Keep `C:\MMCRM` or select another empty folder.
 3. Wait for **System is running** in the Windows app, then click **Open chats**. Your inbox opens in the browser.
 4. To use a web account, install **Google Chrome**, open **Accounts**, click **+**, choose the messenger, enter the number with the country code and sign in. To connect an Android phone, enable USB debugging, attach the phone by USB and approve the connection on the phone.
@@ -26,8 +32,6 @@ C:\MMCRM\
 ├── .mmcrm-install   Installation marker
 └── .mmcrm-lock      Lock for maintenance operations
 ~~~
-
-The installer is unsigned. To verify it, run `Get-FileHash .\MultiMessengerCRM-Setup.exe` in PowerShell from the download folder. Compare the result with SHA-256 on the [release page](https://github.com/AlexRoss75/MultiMessengerCRM/releases/latest).
 
 ## Install with an AI agent
 
